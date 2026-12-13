@@ -134,7 +134,7 @@ class $modify(MoreLevelsSelectLayer, LevelSelectLayer) {
             return false;
         }
 
-        auto levelsDir = Mod::get()->getResourcesDir() / "levels";
+        auto levelsDir = Mod::get()->getResourcesDir();
         if (!std::filesystem::exists(levelsDir) || !std::filesystem::is_directory(levelsDir)) {
             return true;
         }
