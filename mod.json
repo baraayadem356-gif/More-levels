@@ -1,0 +1,19 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "xpro2027.more-levels",
+	"name": "More Levels",
+	"version": "v1.0.0",
+	"developer": "XPro2027",
+	"description": "Loads level entries from .object.ini and .string.txt files in resources/levels into the main level menu.",
+	"resources": {
+		"files": [
+			"resources/levels/*"
+		]
+	}
+}
